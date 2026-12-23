@@ -1,0 +1,7 @@
+*.zip
+extracted/
+frames/
+*.jpeg
+*.jpg
+*.mp4
+.DS_Store

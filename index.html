@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Happy Birthday | Daughter Of Kashif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="loader">
+    <div class="loader-heart">♥</div>
+    <p>LOADING THE EXPERIENCE</p>
+  </div>
+
+  <canvas id="sparkles"></canvas>
+  <div class="progress" id="progress"></div>
+  <button class="music-btn" id="musicBtn" aria-label="Toggle music">♪</button>
+
+  <main id="app">
+    <section class="panel hero" id="hero">
+      <h1>Happy Birthday</h1>
+      <h2 class="script-name">Daughter Of Kashif</h2>
+      <p class="rotating" id="heroQuote">The universe brought forth perfection today.</p>
+      <p class="from-line">A surprise from Shoaib ♥</p>
+      <button class="pill" id="blowBalloonsBtn">Blow Balloons ♥</button>
+    </section>
+
+    <section class="panel" id="balloons">
+      <div class="glass">
+        <h3>Balloon</h3>
+        <h4 class="script">Pop Game</h4>
+        <p class="hint">Tap floating balloons to pop them for beautiful bursts of confetti!</p>
+        <div class="balloon-stage" id="balloonStage"></div>
+        <p class="status" id="balloonStatus">Pop them all to keep the magic going</p>
+      </div>
+    </section>
+
+    <section class="panel" id="cake">
+      <div class="glass">
+        <h3>Blow &amp; Cut</h3>
+        <h4 class="script">Cake</h4>
+        <div class="cake-wrap" id="cakeWrap">
+          <div class="knife" id="knife"></div>
+          <div class="cake-svg" id="cakeVisual">
+            <div class="flame" id="flame"></div>
+            <div class="candle"></div>
+            <div class="cake-body" id="cakeBody">
+              <div class="layer top-layer"></div>
+              <div class="drip"></div>
+              <div class="layer bottom-layer"></div>
+              <div class="plate"></div>
+            </div>
+          </div>
+        </div>
+        <p class="status" id="cakeStatus">🎂 Phase 1: Blow the candle flame out to unlock slicing!</p>
+        <div class="cake-actions">
+          <button class="pill small" id="blowBtn">Blow Candle</button>
+          <button class="pill small ghost" id="cutBtn" disabled>Cut Cake</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="choice">
+      <div class="glass">
+        <h3>The Ultimate</h3>
+        <h4 class="script">Choice</h4>
+        <p class="hint">Are you ready to make a secret lifetime memory with me today?</p>
+        <div class="choice-row" id="choiceRow">
+          <button class="choice-btn no" id="noBtn">NO!</button>
+          <button class="choice-btn yes" id="yesBtn">YES!</button>
+        </div>
+        <p class="status hidden" id="choiceStatus">✨ Correct! May our connection stay magical forever! ✨</p>
+      </div>
+    </section>
+
+    <section class="panel" id="gifts">
+      <div class="glass">
+        <h3>Select Your</h3>
+        <h4 class="script">Mystery Gift</h4>
+        <p class="hint">Pick one of the magical box packages to open up your present!</p>
+        <div class="gifts-grid" id="giftsGrid"></div>
+        <p class="status" id="giftStatus">&nbsp;</p>
+      </div>
+    </section>
+
+    <section class="panel" id="scratch">
+      <div class="glass">
+        <h3>Scratch Your</h3>
+        <h4 class="script">Wish</h4>
+        <p class="hint">Use your mouse cursor or touch screen to scratch out the gold surface.</p>
+        <div class="scratch-card" id="scratchCard">
+          <div class="scratch-message">
+            <h5>Happy Birthday!</h5>
+            <p>You are the star that lights up my skies. May your life be filled with endless joy, magic, and sweet memories. ❤️</p>
+            <p class="tiny">— Shoaib</p>
+          </div>
+          <canvas id="scratchCanvas"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="vault">
+      <div class="glass" id="vaultLock">
+        <h3>Vault of</h3>
+        <h4 class="script">Secrets</h4>
+        <p class="hint">Enter the special pass-key [Hint: 25 12]</p>
+        <input type="text" id="vaultKey" placeholder="Enter key..." autocomplete="off" />
+        <button class="pill" id="vaultBtn">Unlock Story</button>
+        <p class="status error hidden" id="vaultError">That key doesn’t fit… try the hint.</p>
+      </div>
+      <div class="glass hidden" id="vaultLetter">
+        <h3>Vault of</h3>
+        <h4 class="script">Secrets</h4>
+        <p class="letter" id="letterText"></p>
+      </div>
+    </section>
+
+    <section class="panel" id="memories">
+      <div class="glass">
+        <h3>Little</h3>
+        <h4 class="script">Constellation</h4>
+        <p class="hint">A few stars Shoaib saved just for Daughter Of Kashif.</p>
+        <div class="polaroids">
+          <article class="polaroid rot-l">
+            <div class="photo p1">✨</div>
+            <p>Your laugh</p>
+          </article>
+          <article class="polaroid rot-r">
+            <div class="photo p2">🌙</div>
+            <p>Your calm</p>
+          </article>
+          <article class="polaroid">
+            <div class="photo p3">🎀</div>
+            <p>Your glow</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="hug">
+      <div class="glass">
+        <h3>Send a</h3>
+        <h4 class="script">Virtual Hug</h4>
+        <p class="hint">Hold the heart. Let it grow. That’s how much this day means.</p>
+        <button class="hug-heart" id="hugHeart">♥</button>
+        <p class="status" id="hugStatus">Press &amp; hold</p>
+      </div>
+    </section>
+
+    <section class="panel finale" id="finale">
+      <canvas id="fireworks"></canvas>
+      <h1>Happy Birthday</h1>
+      <h2 class="script-name">Daughter Of Kashif</h2>
+      <p class="hint">May this year wrap you in softness, courage, and a little extra sparkle.</p>
+      <p class="from-line">With all my heart — Shoaib</p>
+      <button class="pill" id="replayFireworks">Launch Fireworks</button>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
