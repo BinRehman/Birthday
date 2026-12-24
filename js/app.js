@@ -44,6 +44,11 @@ Happy Birthday, my absolute favorite adventure.
   $("blowBalloonsBtn").onclick = () => {
     $("balloons").scrollIntoView({ behavior: "smooth" });
   };
+  document.querySelectorAll(".next-btn").forEach((btn) => {
+    btn.onclick = () => {
+      $(btn.dataset.next).scrollIntoView({ behavior: "smooth" });
+    };
+  });
 
   const sparkles = $("sparkles");
   const sctx = sparkles.getContext("2d");

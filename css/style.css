@@ -146,6 +146,7 @@ h4.script { font-size: 42px; margin-top: -6px; }
   font-size: 16px;
 }
 .pill.small { padding: 10px 22px; font-size: 14px; }
+.next-btn { margin-top: 18px; }
 .pill.ghost {
   background: transparent;
   border: 1px solid var(--line);

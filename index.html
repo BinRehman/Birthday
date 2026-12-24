@@ -35,6 +35,7 @@
         <p class="hint">Tap floating balloons to pop them for beautiful bursts of confetti!</p>
         <div class="balloon-stage" id="balloonStage"></div>
         <p class="status" id="balloonStatus">Pop them all to keep the magic going</p>
+        <button class="pill small next-btn" type="button" data-next="cake">Next ♥</button>
       </div>
     </section>
 
@@ -60,6 +61,7 @@
           <button class="pill small" id="blowBtn">Blow Candle</button>
           <button class="pill small ghost" id="cutBtn" disabled>Cut Cake</button>
         </div>
+        <button class="pill small next-btn" type="button" data-next="choice">Next ♥</button>
       </div>
     </section>
 
@@ -73,6 +75,7 @@
           <button class="choice-btn yes" id="yesBtn" type="button">YES!</button>
         </div>
         <p class="status hidden" id="choiceStatus">✨ Correct! May our connection stay magical forever! ✨</p>
+        <button class="pill small next-btn" type="button" data-next="gifts">Next ♥</button>
       </div>
     </section>
 
@@ -83,6 +86,7 @@
         <p class="hint">Pick one of the magical box packages to open up your present!</p>
         <div class="gifts-grid" id="giftsGrid"></div>
         <p class="status" id="giftStatus">&nbsp;</p>
+        <button class="pill small next-btn" type="button" data-next="scratch">Next ♥</button>
       </div>
     </section>
 
@@ -99,6 +103,7 @@
           </div>
           <canvas id="scratchCanvas"></canvas>
         </div>
+        <button class="pill small next-btn" type="button" data-next="vault">Next ♥</button>
       </div>
     </section>
 
@@ -110,11 +115,13 @@
         <input type="text" id="vaultKey" placeholder="Enter key..." autocomplete="off" />
         <button class="pill" id="vaultBtn">Unlock Story</button>
         <p class="status error hidden" id="vaultError">That key doesn’t fit… try the hint.</p>
+        <button class="pill small next-btn" type="button" data-next="memories">Next ♥</button>
       </div>
       <div class="glass hidden" id="vaultLetter">
         <h3>Vault of</h3>
         <h4 class="script">Secrets</h4>
         <p class="letter" id="letterText"></p>
+        <button class="pill small next-btn" type="button" data-next="memories">Next ♥</button>
       </div>
     </section>
 
@@ -137,6 +144,7 @@
             <p>Your glow</p>
           </article>
         </div>
+        <button class="pill small next-btn" type="button" data-next="hug">Next ♥</button>
       </div>
     </section>
 
@@ -147,6 +155,7 @@
         <p class="hint">Hold the heart. Let it grow. That’s how much this day means.</p>
         <button class="hug-heart" id="hugHeart">♥</button>
         <p class="status" id="hugStatus">Press &amp; hold</p>
+        <button class="pill small next-btn" type="button" data-next="finale">Next ♥</button>
       </div>
     </section>
 
