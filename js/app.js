@@ -7,9 +7,9 @@
   ];
 
   const gifts = [
-    { emoji: "🌸", title: "warm hugs.", coupon: "🌸 warm hugs coupon!" },
-    { emoji: "🎁", title: "secret wish.", coupon: "🎁 secret wish coupon!" },
-    { emoji: "💗", title: "infinite love.", coupon: "💗 infinite love coupon!" }
+    { emoji: "🌸", title: "warm hugs.", coupon: "🌸 warm hugs coupon!", image: "img/warm-hugs.jpeg" },
+    { emoji: "🎁", title: "secret wish.", coupon: "🎁 secret wish coupon!", image: "img/secret-wish.jpeg" },
+    { emoji: "💗", title: "infinite love.", coupon: "💗 infinite love coupon!", image: "img/infinite-love.jpeg" }
   ];
 
   const letter = `To the world, you may just be one single person. But to me, you are my universe, the entire cosmic fabric, the gravity holding everything together and the soft ambient light that makes reality infinitely warm.
@@ -173,13 +173,7 @@ Happy Birthday, my absolute favorite adventure.
   const noBtn = $("noBtn");
   const yesBtn = $("yesBtn");
   function centerYes() {
-    const row = $("choiceRow");
-    const r = row.getBoundingClientRect();
-    const y = yesBtn.getBoundingClientRect();
-    yesBtn.style.position = "absolute";
-    yesBtn.style.left = `${(r.width - y.width) / 2}px`;
-    yesBtn.style.top = `${(r.height - y.height) / 2}px`;
-    yesBtn.style.zIndex = "5";
+    yesBtn.classList.add("covering");
   }
   noBtn.addEventListener("mouseenter", centerYes);
   noBtn.addEventListener("touchstart", (e) => {
@@ -200,12 +194,13 @@ Happy Birthday, my absolute favorite adventure.
   gifts.forEach((g) => {
     const el = document.createElement("div");
     el.className = "gift";
-    el.innerHTML = `<div class="lid"></div><div class="box"></div><div class="reveal">${g.emoji} ${g.title}</div>`;
+    el.innerHTML = `<div class="gift-stage"><div class="reveal"><img src="${g.image}" alt="${g.title}" /></div><div class="lid"></div><div class="box"></div></div><div class="gift-label">${g.emoji} ${g.title}</div>`;
     el.onclick = () => {
+      if (el.classList.contains("open")) return;
       el.classList.add("open");
       $("giftStatus").textContent = g.coupon;
       const rect = el.getBoundingClientRect();
-      burst(rect.left + rect.width / 2, rect.top, 30);
+      burst(rect.left + rect.width / 2, rect.top + 20, 30);
     };
     grid.appendChild(el);
   });
